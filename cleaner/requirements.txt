@@ -1,2 +1,0 @@
-telethon>=1.36.0
-flowpeek==0.1.337
